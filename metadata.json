@@ -1,0 +1,8 @@
+{
+  "name": "ORATOR.AI",
+  "description": "Autonomous public speaking coach observing posture, tone, and pace to provide reasoning-based feedback.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
